@@ -1,5 +1,10 @@
 # Gurgaon Real Estate Property Analysis
 
+## 🚀 Live Deployment
+**[Access the deployed application here](https://real-estate-data-science-application-2herwu2appszq5w4kwjynd.streamlit.app/)**
+
+---
+
 A comprehensive data analysis and machine learning project for predicting property prices in Gurgaon, with interactive analytics dashboards and recommendation systems.
 
 ## Project Overview
@@ -76,10 +81,6 @@ This project analyzes Gurgaon real estate data to:
    ```
 
 ## Usage
-
-### 🚀 Live Deployment
-Access the deployed application here:
-**[Gurgaon Real Estate Data Science Application](https://real-estate-data-science-application-2herwu2appszq5w4kwjynd.streamlit.app/)**
 
 ### Run the Streamlit App Locally
 ```bash
